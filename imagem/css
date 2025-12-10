@@ -1,0 +1,19 @@
+ header {
+            background-color: rgb(192, 123, 224);
+            width: 100%;
+            height: 50px;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .login {
+            margin-left: 1800px;
+            border: none;
+            padding: 8px;
+            border-radius: 10px;
+        }

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            max-width: 100%;
+        }
+
+        .container {
+            height: 1000px;
+            position: relative;
+            display: inline-block;
+            overflow: hidden;
+        }
+
+        .container img {
+            position: relative;
+            display: inline-block;
+        }
+
+        .text {
+            position: absolute;
+            /* Posiciona o texto em relação ao .container */
+            top: 40%;
+            /* Centraliza verticalmente */
+            left: 20%;
+            /* Centraliza horizontalmente */
+            transform: translate(-50%, -50%);
+            /* Ajuste para centralizar perfeitamente */
+            color: black;
+            /* Cor do texto */
+            text-align: center;
+            /* Centraliza o texto dentro da div */
+            z-index: 1;
+            /* Garante que o texto fique acima da imagem */
+        }
+
+        input {
+            padding: 8px;
+            width: 400px;
+            border-radius: 50px;
+        }
+
+        .botao-login {
+            position: absolute;
+            top: 2%;
+            left: 96%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            padding: 10px 20px;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            cursor: pointer;
+            border: none;
+        }
+
+        .botao-login:hover {
+            background-color: #0056b3;
+            /* Cor mais escura ao passar o mouse */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <img src="imagem/fundo.jpg" alt="">
+
+        <div class="text">
+            <h1>Guia de Exames</h1>
+            <input placeholder="o que você procura?" type="text">
+        </div>
+
+        <div class="login">
+        <a href="/login" class="botao-login">
+            Login
+        </a>
+    </div>
+
+    </div>
+
+    
+
+
+</body>
+
+</html>
